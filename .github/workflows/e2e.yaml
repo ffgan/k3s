@@ -42,7 +42,7 @@ jobs:
       max-parallel: 3
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with: {fetch-depth: 1}
       
       - name: Set up vagrant and libvirt
@@ -102,7 +102,7 @@ jobs:
         dtest: [basics, bootstraptoken, cacerts, compat, lazypull, upgrade]
     steps:
     - name: Checkout
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
       with:
         fetch-depth: 1
     - name: "Download k3s image"
